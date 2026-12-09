@@ -1,0 +1,17 @@
+## Build artifacts
+[Bb]in/
+[Oo]bj/
+*.user
+
+## IDE stuff
+.vs/
+.idea/
+*.suo
+*.userosscache
+*.sln.docstates
+
+## User-specific files
+*.rsuser
+*.suo
+
+## App config with local secrets (keep template instead)
